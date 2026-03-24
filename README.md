@@ -7,49 +7,32 @@
 
 ## 📋 Table of Contents
 
-- **🏢 Role & Team Structure**
   1. [What Will Be Your Daily Responsibilities?](#1-what-will-be-your-daily-responsibilities)
   2. [How Does Your Day Start and Look Like?](#2-how-does-your-day-start-and-what-does-it-look-like)
   3. [Who Will You Be Reporting To?](#3-who-will-you-be-reporting-to)
   4. [How Many Members Are in Your Team?](#4-how-many-members-are-in-your-team)
   5. [Are You Working for a Project or a Client? Who Is Your Client?](#5-are-you-working-for-a-project-or-a-client-who-is-your-client)
-
-- **🎫 Tickets & Jira — What a DevOps Engineer Handles**
   6. [Types of Tickets a DevOps Engineer Gets](#6-types-of-tickets-a-devops-engineer-gets)
   7. [How Does a Jira Ticket Look?](#7-how-does-a-jira-ticket-look--example)
   8. [How Does a Service Ticket Look?](#8-how-does-a-service-ticket-look--example)
-
-- **📏 SLA, SLI & SLO — The Reliability Triangle**
   9. [What Are SLA, SLI, and SLO?](#9-what-are-sla-sli-and-slo)
-
-- **🔧 Operations & Incident Management**
   10. [On-Call Rotations & Incident Management](#10-have-you-been-part-of-on-call-rotations-or-incident-management)
   11. [How Do You Troubleshoot an Issue in Production?](#11-how-do-you-troubleshoot-an-issue-in-production)
   12. [How Do You Handle Pressure When Production Is Down?](#12-how-do-you-handle-pressure-when-production-is-down)
   13. [What Do You Do When a Deployment Fails?](#13-what-do-you-do-when-a-deployment-fails-in-production)
-
-- **🚀 Release, Agile & Pipelines**
   14. [Release Cycle & Agile Framework](#14-what-is-your-release-cycle-and-are-you-following-any-agile-framework)
   15. [How Do You Manage and Maintain CI/CD Pipelines?](#15-how-do-you-manage-and-maintain-your-cicd-pipelines)
-
-- **🤝 Collaboration & Cross-Team Work**
   16. [How Do You Collaborate With Dev and QA Teams?](#16-how-do-you-collaborate-with-development-and-qa-teams)
   17. [How Do You Communicate Complex Issues to Non-Technical Stakeholders?](#17-how-do-you-communicate-complex-issues-to-non-technical-stakeholders)
   18. [How Do You Handle Knowledge Sharing and Documentation?](#18-how-do-you-handle-knowledge-sharing-and-documentation-in-your-team)
-
-- **☁️ Cloud, Cost & Security**
   19. [Have You Worked on Cloud Cost Optimization?](#19-have-you-ever-worked-on-cloud-cost-optimization)
   20. [How Do You Handle Security and Compliance?](#20-how-do-you-handle-security-and-compliance-in-your-devops-workflow)
-
-- **🏆 Scenario & Situational Questions**
   21. [What's the Biggest Challenge You've Faced in Production?](#21-whats-the-biggest-challenge-youve-faced-in-production)
   22. [What Is Your Strength?](#22-what-is-your-strength)
   23. [What Is Your Weakness?](#23-what-is-your-weakness)
   24. [Tell Me About a Time You Had to Make a Tough Decision Quickly](#24-tell-me-about-a-time-you-had-to-make-a-tough-decision-quickly)
   25. [Describe a Situation Where Your Solution Didn't Work](#25-describe-a-situation-where-your-solution-didnt-work)
   26. [How Do You Stay Updated With New Tools and Cloud Features?](#26-how-do-you-stay-updated-with-new-tools-and-cloud-features)
-
-- **📌 Reference**
   27. [Pro Tips & Golden Rules](#-pro-tips--golden-rules)
 
 ---
